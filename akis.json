@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "zaman": "2026-11-30T08:15:38+03:00",
+ "zaman": "2026-11-30T18:02:33+03:00",
  "kadans": "saatlik",
  "durum": "iyi",
  "sayilar": {
@@ -9,8 +9,8 @@
   "gecen": 5,
   "bilinen": 0,
   "sorun": 0,
-  "sure": 1.7,
-  "kosu": 1616
+  "sure": 1.6,
+  "kosu": 1628
  },
  "sorunlar": [],
  "bilinenler": [],
@@ -34,21 +34,21 @@
  },
  "derin": {
   "kadans": "gunluk",
-  "zaman": "2026-11-29T16:23:59+03:00",
+  "zaman": "2026-11-30T17:01:18+03:00",
   "kontrol": 110,
-  "sinama": 3290,
-  "gecen": 106,
-  "sorun": 3,
+  "sinama": 3255,
+  "gecen": 86,
+  "sorun": 23,
   "gruplar": {
    "yayin": {
-    "gecen": 15,
+    "gecen": 10,
     "toplam": 15,
-    "sinama": 147
+    "sinama": 111
    },
    "bekci": {
     "gecen": 8,
     "toplam": 9,
-    "sinama": 83
+    "sinama": 84
    },
    "yedek": {
     "gecen": 0,
@@ -91,55 +91,13 @@
     "sinama": 1
    },
    "davranis": {
-    "gecen": 57,
+    "gecen": 42,
     "toplam": 57,
     "sinama": 57
    }
   }
  },
  "mesajlar": [
-  {
-   "id": "c69ae99134e8",
-   "t": 1795692201667,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
-  {
-   "id": "be7efc95b5c0",
-   "t": 1795714337688,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 90.3 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
-  {
-   "id": "f33c9fce6485",
-   "t": 1795715642480,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
-  {
-   "id": "d91a8daf2437",
-   "t": 1795781017046,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "Uygulamada düzeltilmesi gereken iki önemli durum var: Telefon yedeğiniz 91,1 gündür güncellenmediği için 14 günlük sınırı aşmış ve app.js dosyasında bir adet Kurmancî çevirisi eksik kalmış. \n\nÖncelikle en son güncellemeleri kaybetmemek için yeni bir telefon yedeği almanız gerekiyor. Ardından app.js dosyasındaki \"Bu duraklar internetsiz haritada yok. Bir bö\" ile başlayan eksik çeviriyi tamamlamalısınız.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 91.1 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
-  {
-   "id": "4aa62e0ec37a",
-   "t": 1795782200317,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
-  {
-   "id": "7c2ddb1bc155",
-   "t": 1795803243494,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "Telefonundaki uygulama verilerinin güvenliği için alınan son yedek 91 gündür güncellenmemiş ve Kurmancî dil seçeneğinde bir cümlenin çevirisi yarım kalmış. En kısa sürede yeni bir veri yedeği almalı ve uygulamadaki eksik Kurmancî metni tamamlamalısın. Bu işlemler tamamlandığında uygulaman daha güvenli ve eksiksiz çalışacaktır.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 91.3 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
   {
    "id": "a06487975e47",
    "t": 1795805640493,
@@ -272,6 +230,48 @@
    "onem": "iyi",
    "baslik": "Söylediğim sorunlar kapandı",
    "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
+  },
+  {
+   "id": "2dc3b11d8c26",
+   "t": 1796019656369,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "id": "05648bb6390a",
+   "t": 1796026171108,
+   "onem": "sorun",
+   "baslik": "6 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Canlı sürüm yereldekiyle aynı\n   okunamadı: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 93.9 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Bilgi paketi yayında\n   canlı pakete ulaşılamadı"
+  },
+  {
+   "id": "c1e1cee8d9c3",
+   "t": 1796027483065,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "id": "65445bfde27e",
+   "t": 1796047278995,
+   "onem": "sorun",
+   "baslik": "23 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Canlı sürüm yereldekiyle aynı\n   okunamadı: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 94.2 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Bilgi paketi yayında\n   canlı pakete ulaşılamadı"
+  },
+  {
+   "id": "92b5304cc6e4",
+   "t": 1796048397919,
+   "onem": "sorun",
+   "baslik": "6 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Canlı sürüm yereldekiyle aynı\n   okunamadı: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 94.2 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Bilgi paketi yayında\n   canlı pakete ulaşılamadı"
+  },
+  {
+   "id": "0278b2990b21",
+   "t": 1796050953058,
+   "onem": "iyi",
+   "baslik": "Söylediğim sorunlar kapandı",
+   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
   }
  ],
  "bekleyen": [
@@ -301,6 +301,24 @@
     "Gerçekten bozuk, bak",
     "Yanlış alarm"
    ]
+  },
+  {
+   "id": "5231e9846fed",
+   "soru": "“Canlı sürüm yereldekiyle aynı” kontrolü takılıyor ve kendim onaramadım. Bu senin bildiğin ve kabul ettiğin bir durum mu, yoksa gerçekten bozuk mu? (Ayrıntısı panoda duruyor.)",
+   "secenekler": [
+    "Bu bilinen bir durum",
+    "Gerçekten bozuk, bak",
+    "Yanlış alarm"
+   ]
+  },
+  {
+   "id": "579af20b57b5",
+   "soru": "“Canlı dosyalar indirilebiliyor” kontrolü takılıyor ve kendim onaramadım. Bu senin bildiğin ve kabul ettiğin bir durum mu, yoksa gerçekten bozuk mu? (Ayrıntısı panoda duruyor.)",
+   "secenekler": [
+    "Bu bilinen bir durum",
+    "Gerçekten bozuk, bak",
+    "Yanlış alarm"
+   ]
   }
  ],
  "telefonSinamasi": [
@@ -312,78 +330,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-11-28T21:32:37+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-11-28T22:01:54+03:00",
-   "k": "6saat",
-   "g": 34,
-   "n": 37
-  },
-  {
-   "t": "2026-11-28T22:37:43+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-11-28T23:42:48+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-11-29T00:47:53+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-11-29T01:53:00+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-11-29T02:58:07+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-11-29T04:03:13+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-11-29T04:13:19+03:00",
-   "k": "6saat",
-   "g": 34,
-   "n": 37
-  },
-  {
-   "t": "2026-11-29T05:08:18+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-11-29T06:13:22+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-11-29T07:18:27+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-11-29T08:23:32+03:00",
    "k": "saatlik",
@@ -548,6 +494,78 @@
   },
   {
    "t": "2026-11-30T08:15:38+03:00",
+   "k": "saatlik",
+   "g": 5,
+   "n": 5
+  },
+  {
+   "t": "2026-11-30T09:20:56+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-11-30T10:26:09+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-11-30T11:09:31+03:00",
+   "k": "6saat",
+   "g": 30,
+   "n": 37
+  },
+  {
+   "t": "2026-11-30T11:31:22+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-11-30T12:36:36+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-11-30T13:41:50+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-11-30T14:47:03+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-11-30T15:52:16+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-11-30T16:57:30+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-11-30T17:01:18+03:00",
+   "k": "gunluk",
+   "g": 86,
+   "n": 110
+  },
+  {
+   "t": "2026-11-30T17:19:57+03:00",
+   "k": "6saat",
+   "g": 30,
+   "n": 37
+  },
+  {
+   "t": "2026-11-30T18:02:33+03:00",
    "k": "saatlik",
    "g": 5,
    "n": 5
