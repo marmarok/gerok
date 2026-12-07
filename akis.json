@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "zaman": "2026-12-07T10:29:51+03:00",
+ "zaman": "2026-12-07T12:40:10+03:00",
  "kadans": "saatlik",
  "durum": "iyi",
  "sayilar": {
@@ -9,8 +9,8 @@
   "gecen": 5,
   "bilinen": 0,
   "sorun": 0,
-  "sure": 0.8,
-  "kosu": 1803
+  "sure": 0.9,
+  "kosu": 1805
  },
  "sorunlar": [],
  "bilinenler": [],
@@ -98,20 +98,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "dbca8524d3e9",
-   "t": 1796410065347,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
-  {
-   "id": "165f2db7279d",
-   "t": 1796412344951,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "Uygulamanızda iki önemli bakım ihtiyacı bulunuyor: Telefon yedeğiniz 98.4 gündür güncellenmediği için eski kalmış ve Kurmancî dil seçeneğinde eksik bir çeviri metni tespit edilmiş. \n\nÖncelikle en güncel verilerinizin kaybolmaması için yeni bir yedek oluşturmanız gerekiyor. Ardından `app.js` dosyasındaki \"Bu duraklar internetsiz haritada yok. Bir bö\" ile başlayan eksik Kurmancî çevirisini tamamlamalısınız.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 98.4 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
   {
    "id": "b150bf7f4ee5",
    "t": 1796413970429,
@@ -272,6 +258,20 @@
    "onem": "iyi",
    "baslik": "Söylediğim sorunlar kapandı",
    "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
+  },
+  {
+   "id": "0e9790b04b1e",
+   "t": 1796632508647,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 51] Network is unreachable>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 51] Network is unreachable>"
+  },
+  {
+   "id": "8af4d6840781",
+   "t": 1796636410678,
+   "onem": "iyi",
+   "baslik": "Söylediğim sorunlar kapandı",
+   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
   }
  ],
  "bekleyen": [
@@ -312,18 +312,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-05T21:40:15+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-05T22:14:27+03:00",
-   "k": "gunluk",
-   "g": 106,
-   "n": 110
-  },
   {
    "t": "2026-12-05T22:45:22+03:00",
    "k": "saatlik",
@@ -548,6 +536,18 @@
   },
   {
    "t": "2026-12-07T10:29:51+03:00",
+   "k": "saatlik",
+   "g": 5,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T11:35:08+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T12:40:10+03:00",
    "k": "saatlik",
    "g": 5,
    "n": 5
