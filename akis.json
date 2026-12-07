@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "zaman": "2026-12-07T12:40:10+03:00",
+ "zaman": "2026-12-07T18:06:31+03:00",
  "kadans": "saatlik",
  "durum": "iyi",
  "sayilar": {
@@ -9,8 +9,8 @@
   "gecen": 5,
   "bilinen": 0,
   "sorun": 0,
-  "sure": 0.9,
-  "kosu": 1805
+  "sure": 3.4,
+  "kosu": 1811
  },
  "sorunlar": [],
  "bilinenler": [],
@@ -98,41 +98,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "b150bf7f4ee5",
-   "t": 1796413970429,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
-  {
-   "id": "da0aac04f2a3",
-   "t": 1796434591349,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "Sistemde iki yüksek öncelikli bakım ihtiyacı bulunuyor: Telefonunuzdaki veri yedeğinin üzerinden 98 günden fazla zaman geçmiş ve \"app.js\" dosyasında Kürtçe (Kurmancî) dilinde bir cümle yarım kalmış. \n\nGüncel bilgilerinizi kaybetmemek için yeni bir yedek oluşturmanız ve ilgili dosyada eksik kalan çeviri cümlesini tamamlamanız gerekiyor. Böylece uygulamanız güncel ve eksiksiz çalışmaya devam edecektir.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 98.6 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
-  {
-   "id": "1fa9f8f1ac5b",
-   "t": 1796437420853,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
-  {
-   "id": "b2d6917bef1f",
-   "t": 1796456818116,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "Sisteminizde düzeltilmesi gereken iki önemli durum var. Telefonunuzdaki en son uygulama yedeği 98 gün öncesine ait olduğu için güncelliğini yitirmiş ve `app.js` dosyasındaki Kurmancî dil seçeneğinde bir cümlenin çevirisi eksik kalmış. Yedeğinizi yenilemeniz ve eksik olan bu tek çeviri metnini ilgili dosyaya eklemeniz gerekiyor.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 98.9 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
-  {
-   "id": "d6d108f1f8cd",
-   "t": 1796456950726,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
   {
    "id": "1cc2e352d085",
    "t": 1796479036915,
@@ -272,6 +237,41 @@
    "onem": "iyi",
    "baslik": "Söylediğim sorunlar kapandı",
    "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
+  },
+  {
+   "id": "f3c5368b42b9",
+   "t": 1796640328051,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 51] Network is unreachable>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 51] Network is unreachable>"
+  },
+  {
+   "id": "f5ecd5f6564a",
+   "t": 1796644243776,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "id": "4ecc7280eb1b",
+   "t": 1796646461066,
+   "onem": "sorun",
+   "baslik": "6 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Canlı sürüm yereldekiyle aynı\n   okunamadı: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 101.1 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Bilgi paketi yayında\n   canlı pakete ulaşılamadı"
+  },
+  {
+   "id": "42df27a393db",
+   "t": 1796648161918,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "id": "91d24acdc0bc",
+   "t": 1796655991229,
+   "onem": "iyi",
+   "baslik": "Söylediğim sorunlar kapandı",
+   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
   }
  ],
  "bekleyen": [
@@ -301,6 +301,15 @@
     "Gerçekten bozuk, bak",
     "Yanlış alarm"
    ]
+  },
+  {
+   "id": "3fc596192a17",
+   "soru": "“Canlı sürüm yereldekiyle aynı” kontrolü takılıyor ve kendim onaramadım. Bu senin bildiğin ve kabul ettiğin bir durum mu, yoksa gerçekten bozuk mu? (Ayrıntısı panoda duruyor.)",
+   "secenekler": [
+    "Bu bilinen bir durum",
+    "Gerçekten bozuk, bak",
+    "Yanlış alarm"
+   ]
   }
  ],
  "telefonSinamasi": [
@@ -312,42 +321,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-05T22:45:22+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-05T23:07:38+03:00",
-   "k": "6saat",
-   "g": 34,
-   "n": 37
-  },
-  {
-   "t": "2026-12-05T23:50:27+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-06T00:55:33+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-06T02:00:38+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-06T03:05:43+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-06T04:10:48+03:00",
    "k": "saatlik",
@@ -548,6 +521,42 @@
   },
   {
    "t": "2026-12-07T12:40:10+03:00",
+   "k": "saatlik",
+   "g": 5,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T13:45:27+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T14:50:43+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T15:27:40+03:00",
+   "k": "6saat",
+   "g": 30,
+   "n": 37
+  },
+  {
+   "t": "2026-12-07T15:55:58+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T17:01:25+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T18:06:31+03:00",
    "k": "saatlik",
    "g": 5,
    "n": 5
