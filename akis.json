@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "zaman": "2026-12-07T18:06:31+03:00",
+ "zaman": "2026-12-07T23:32:34+03:00",
  "kadans": "saatlik",
  "durum": "iyi",
  "sayilar": {
@@ -9,8 +9,8 @@
   "gecen": 5,
   "bilinen": 0,
   "sorun": 0,
-  "sure": 3.4,
-  "kosu": 1811
+  "sure": 0.9,
+  "kosu": 1817
  },
  "sorunlar": [],
  "bilinenler": [],
@@ -98,34 +98,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "1cc2e352d085",
-   "t": 1796479036915,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "Sisteminde telefon yedeğinin çok eski kaldığı ve Kurmancî dil sözlüğünde tek bir çevirinin eksik olduğu tespit edildi. En son yedek 99 gün önce alındığı için yeni bir telefon yedeği oluşturman ve \"app.js\" dosyasındaki eksik Kurmancî cümleyi tamamlaman gerekiyor. Bu iki küçük düzenlemeyi yaptıktan sonra uygulaman sorunsuz çalışmaya devam edecektir.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 99.2 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
-  {
-   "id": "26c97f14ec8d",
-   "t": 1796480388119,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
-  {
-   "id": "9ffab35b20f1",
-   "t": 1796498072330,
-   "onem": "sorun",
-   "baslik": "3 sorun buldum",
-   "govde": "Telefon yedeğiniz 99 gündür güncellenmediği için eski kalmış ve Kurmancî dil seçeneğinde \"app.js\" dosyasında 1 tane eksik çeviri bulunuyor. Ayrıca sistemde 3 günden fazla süredir bekleyen 1 adet bakım dosyası var. Yedeğinizi yenileyip eksik çeviriyi tamamlamanız ve bekleyen dosyayı gözden geçirmeniz gerekiyor.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 99.4 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Akıl hocası dosyaları bayatlamamış\n   1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-"
-  },
-  {
-   "id": "c731b8c6d2b1",
-   "t": 1796499922193,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
   {
    "id": "34370463bf8a",
    "t": 1796501259966,
@@ -272,6 +244,34 @@
    "onem": "iyi",
    "baslik": "Söylediğim sorunlar kapandı",
    "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
+  },
+  {
+   "id": "32ae134d1599",
+   "t": 1796659910709,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "id": "dd8305d3149e",
+   "t": 1796668686845,
+   "onem": "sorun",
+   "baslik": "6 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Canlı sürüm yereldekiyle aynı\n   okunamadı: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 101.3 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Bilgi paketi yayında\n   canlı pakete ulaşılamadı"
+  },
+  {
+   "id": "0eb36b940277",
+   "t": 1796671652603,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "id": "b2d5a80aecf1",
+   "t": 1796675554636,
+   "onem": "iyi",
+   "baslik": "Söylediğim sorunlar kapandı",
+   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
   }
  ],
  "bekleyen": [
@@ -321,42 +321,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-06T04:10:48+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-06T05:15:52+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-06T05:17:57+03:00",
-   "k": "6saat",
-   "g": 34,
-   "n": 37
-  },
-  {
-   "t": "2026-12-06T06:20:57+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-06T07:26:02+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-06T08:31:08+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-06T09:36:56+03:00",
    "k": "saatlik",
@@ -557,6 +521,42 @@
   },
   {
    "t": "2026-12-07T18:06:31+03:00",
+   "k": "saatlik",
+   "g": 5,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T19:11:50+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T20:17:05+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T21:22:18+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T21:38:06+03:00",
+   "k": "6saat",
+   "g": 30,
+   "n": 37
+  },
+  {
+   "t": "2026-12-07T22:27:32+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-07T23:32:34+03:00",
    "k": "saatlik",
    "g": 5,
    "n": 5
