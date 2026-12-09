@@ -1,44 +1,125 @@
 {
  "bicim": 1,
- "zaman": "2026-12-09T02:39:43+03:00",
- "kadans": "saatlik",
- "durum": "iyi",
+ "zaman": "2026-12-09T03:18:05+03:00",
+ "kadans": "gunluk",
+ "durum": "sorun",
  "sayilar": {
-  "kontrol": 5,
-  "sinama": 38,
-  "gecen": 5,
-  "bilinen": 0,
-  "sorun": 0,
-  "sure": 0.8,
-  "kosu": 1847
+  "kontrol": 54,
+  "sinama": 3234,
+  "gecen": 48,
+  "bilinen": 1,
+  "sorun": 5,
+  "sure": 50.0,
+  "kosu": 1848
  },
- "sorunlar": [],
- "bilinenler": [],
+ "sorunlar": [
+  {
+   "ad": "Telefon yedeği duruyor",
+   "onem": "yuksek",
+   "oyku": "yedek",
+   "not": "2 yedek · en yenisi 102.6 gün önce, 378 MB — 14 günden eski",
+   "onarilabilir": false
+  },
+  {
+   "ad": "Kurmancî sözlüğü tam",
+   "onem": "yuksek",
+   "oyku": "kod",
+   "not": "1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']",
+   "onarilabilir": false
+  },
+  {
+   "ad": "Diskte yer var",
+   "onem": "yuksek",
+   "oyku": "depolama",
+   "not": "6.6 GB boş",
+   "onarilabilir": false
+  },
+  {
+   "ad": "Akıl hocası dosyaları bayatlamamış",
+   "onem": "orta",
+   "oyku": "bekci",
+   "not": "1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-duruyor",
+   "onarilabilir": false
+  },
+  {
+   "ad": "Tarayıcı sınamaları",
+   "onem": "kritik",
+   "oyku": "davranis",
+   "not": "file://~/gerok/bekci/tarayici.mjs:66\n  throw new Error('Chrome açılmadı');\n        ^\n\nError: Chrome açılmadı\n    at chromeBaslat (file://~/gerok/bekci/tarayici.mjs:66:9)\n    at async file://~/gerok/bekci/tarayici.mjs:2261:19\n\nNode.js v26.5.",
+   "onarilabilir": false
+  }
+ ],
+ "bilinenler": [
+  {
+   "ad": "Math.min(...dizi) yığın taşması",
+   "not": "app.js:764; app.js:5084; gerok.js:448; sihirbaz.js:454; sihirbaz.js:455; sihirbaz.js:456 · kabul edildi: Altı yerin hepsi küçük dizi (gün sayısı, durak sayısı, "
+  }
+ ],
  "onarilan": [],
  "gruplar": {
   "yayin": {
-   "gecen": 3,
-   "toplam": 3,
-   "sinama": 6
+   "gecen": 15,
+   "toplam": 15,
+   "sinama": 147
   },
   "bekci": {
-   "gecen": 1,
+   "gecen": 8,
+   "toplam": 9,
+   "sinama": 83
+  },
+  "yedek": {
+   "gecen": 0,
    "toplam": 1,
-   "sinama": 8
+   "sinama": 2
   },
   "koprü": {
    "gecen": 1,
    "toplam": 1,
    "sinama": 24
+  },
+  "kod": {
+   "gecen": 10,
+   "toplam": 11,
+   "sinama": 1545
+  },
+  "veri": {
+   "gecen": 2,
+   "toplam": 2,
+   "sinama": 9
+  },
+  "gizlilik": {
+   "gecen": 7,
+   "toplam": 7,
+   "sinama": 130
+  },
+  "bilgi": {
+   "gecen": 5,
+   "toplam": 5,
+   "sinama": 883
+  },
+  "sartname": {
+   "gecen": 1,
+   "toplam": 1,
+   "sinama": 409
+  },
+  "depolama": {
+   "gecen": 0,
+   "toplam": 1,
+   "sinama": 1
+  },
+  "davranis": {
+   "gecen": 0,
+   "toplam": 1,
+   "sinama": 1
   }
  },
  "derin": {
   "kadans": "gunluk",
-  "zaman": "2026-12-08T02:41:49+03:00",
-  "kontrol": 110,
-  "sinama": 3290,
-  "gecen": 106,
-  "sorun": 3,
+  "zaman": "2026-12-09T03:18:05+03:00",
+  "kontrol": 54,
+  "sinama": 3234,
+  "gecen": 48,
+  "sorun": 5,
   "gruplar": {
    "yayin": {
     "gecen": 15,
@@ -86,25 +167,18 @@
     "sinama": 409
    },
    "depolama": {
-    "gecen": 1,
+    "gecen": 0,
     "toplam": 1,
     "sinama": 1
    },
    "davranis": {
-    "gecen": 57,
-    "toplam": 57,
-    "sinama": 57
+    "gecen": 0,
+    "toplam": 1,
+    "sinama": 1
    }
   }
  },
  "mesajlar": [
-  {
-   "id": "42a2b9c2d57f",
-   "t": 1796590611615,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 100.4 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
   {
    "id": "012d19bed5e3",
    "t": 1796593764935,
@@ -272,6 +346,13 @@
    "onem": "iyi",
    "baslik": "Söylediğim sorunlar kapandı",
    "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
+  },
+  {
+   "id": "73d201c95044",
+   "t": 1796775486770,
+   "onem": "sorun",
+   "baslik": "5 sorun buldum",
+   "govde": "Uygulamanızın internet tarayıcısı testi Chrome açılamadığı için yarıda kaldı, 102 gündür telefon yedeği alınmamış ve Kurmancî dilinde bir çeviri eksik görünüyor. Ayrıca 6.6 GB boş alanınız olmasına rağmen bir kontrol dosyası 3 günden fazladır bekliyor. Öncelikle Chrome testinin neden çalışmadığını kontrol edip, eksik olan Kurmancî çevirisini tamamlamalı ve yeni bir telefon yedeği almalısınız.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 102.6 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [yuksek] Diskte yer var\n   6."
   }
  ],
  "bekleyen": [
@@ -301,6 +382,15 @@
     "Gerçekten bozuk, bak",
     "Yanlış alarm"
    ]
+  },
+  {
+   "id": "2fd188eab535",
+   "soru": "“Diskte yer var” kontrolü takılıyor ve kendim onaramadım. Bu senin bildiğin ve kabul ettiğin bir durum mu, yoksa gerçekten bozuk mu? (Ayrıntısı panoda duruyor.)",
+   "secenekler": [
+    "Bu bilinen bir durum",
+    "Gerçekten bozuk, bak",
+    "Yanlış alarm"
+   ]
   }
  ],
  "telefonSinamasi": [
@@ -312,12 +402,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-07T15:27:40+03:00",
-   "k": "6saat",
-   "g": 30,
-   "n": 37
-  },
   {
    "t": "2026-12-07T15:55:58+03:00",
    "k": "saatlik",
@@ -551,6 +635,12 @@
    "k": "saatlik",
    "g": 5,
    "n": 5
+  },
+  {
+   "t": "2026-12-09T03:18:05+03:00",
+   "k": "gunluk",
+   "g": 48,
+   "n": 54
   }
  ]
 }
