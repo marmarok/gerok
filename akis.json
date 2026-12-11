@@ -1,80 +1,35 @@
 {
  "bicim": 1,
- "zaman": "2026-12-11T12:09:22+03:00",
- "kadans": "6saat",
- "durum": "sorun",
+ "zaman": "2026-12-11T12:15:18+03:00",
+ "kadans": "saatlik",
+ "durum": "iyi",
  "sayilar": {
-  "kontrol": 37,
-  "sinama": 2693,
-  "gecen": 34,
-  "bilinen": 1,
-  "sorun": 2,
-  "sure": 15.1,
-  "kosu": 1912
+  "kontrol": 5,
+  "sinama": 38,
+  "gecen": 5,
+  "bilinen": 0,
+  "sorun": 0,
+  "sure": 0.6,
+  "kosu": 1913
  },
- "sorunlar": [
-  {
-   "ad": "Telefon yedeği duruyor",
-   "onem": "yuksek",
-   "oyku": "yedek",
-   "not": "2 yedek · en yenisi 105.0 gün önce, 378 MB — 14 günden eski",
-   "onarilabilir": false
-  },
-  {
-   "ad": "Kurmancî sözlüğü tam",
-   "onem": "yuksek",
-   "oyku": "kod",
-   "not": "1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']",
-   "onarilabilir": false
-  }
- ],
- "bilinenler": [
-  {
-   "ad": "Math.min(...dizi) yığın taşması",
-   "not": "app.js:764; app.js:5084; gerok.js:448; sihirbaz.js:454; sihirbaz.js:455; sihirbaz.js:456 · kabul edildi: Altı yerin hepsi küçük dizi (gün sayısı, durak sayısı, "
-  }
- ],
+ "sorunlar": [],
+ "bilinenler": [],
  "onarilan": [],
  "gruplar": {
   "yayin": {
-   "gecen": 10,
-   "toplam": 10,
-   "sinama": 103
+   "gecen": 3,
+   "toplam": 3,
+   "sinama": 6
   },
   "bekci": {
-   "gecen": 4,
-   "toplam": 4,
-   "sinama": 16
-  },
-  "yedek": {
-   "gecen": 0,
+   "gecen": 1,
    "toplam": 1,
-   "sinama": 2
+   "sinama": 8
   },
   "koprü": {
    "gecen": 1,
    "toplam": 1,
    "sinama": 24
-  },
-  "kod": {
-   "gecen": 8,
-   "toplam": 9,
-   "sinama": 1528
-  },
-  "veri": {
-   "gecen": 2,
-   "toplam": 2,
-   "sinama": 9
-  },
-  "gizlilik": {
-   "gecen": 5,
-   "toplam": 5,
-   "sinama": 128
-  },
-  "bilgi": {
-   "gecen": 5,
-   "toplam": 5,
-   "sinama": 883
   }
  },
  "derin": {
@@ -143,13 +98,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "73d201c95044",
-   "t": 1796775486770,
-   "onem": "sorun",
-   "baslik": "5 sorun buldum",
-   "govde": "Uygulamanızın internet tarayıcısı testi Chrome açılamadığı için yarıda kaldı, 102 gündür telefon yedeği alınmamış ve Kurmancî dilinde bir çeviri eksik görünüyor. Ayrıca 6.6 GB boş alanınız olmasına rağmen bir kontrol dosyası 3 günden fazladır bekliyor. Öncelikle Chrome testinin neden çalışmadığını kontrol edip, eksik olan Kurmancî çevirisini tamamlamalı ve yeni bir telefon yedeği almalısınız.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 102.6 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [yuksek] Diskte yer var\n   6."
-  },
   {
    "id": "65b62117438c",
    "t": 1796777088349,
@@ -317,6 +265,13 @@
    "onem": "sorun",
    "baslik": "2 sorun buldum",
    "govde": "Sisteminizde eski bir telefon yedeği unutulmuş ve uygulama sözlüğünde eksik bir metin kalmış. Yer açmak için 14 günden eski olan 378 MB'lık yedeği silmeli ve app.js dosyasındaki yarım kalan Kurmanca çeviriyi tamamlamalısınız. Bu küçük düzeltmeler uygulamanızın daha düzenli ve eksiksiz çalışmasını sağlayacaktır.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 105.0 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
+  },
+  {
+   "id": "c611f9c2b0cc",
+   "t": 1796980518342,
+   "onem": "iyi",
+   "baslik": "Söylediğim sorunlar kapandı",
+   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
   }
  ],
  "bekleyen": [
@@ -357,12 +312,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-10T01:26:48+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-10T02:31:54+03:00",
    "k": "saatlik",
@@ -596,6 +545,12 @@
    "k": "6saat",
    "g": 34,
    "n": 37
+  },
+  {
+   "t": "2026-12-11T12:15:18+03:00",
+   "k": "saatlik",
+   "g": 5,
+   "n": 5
   }
  ]
 }
