@@ -1,16 +1,16 @@
 {
  "bicim": 1,
- "zaman": "2026-12-12T02:52:48+03:00",
- "kadans": "6saat",
+ "zaman": "2026-12-12T02:57:32+03:00",
+ "kadans": "haftalik",
  "durum": "sorun",
  "sayilar": {
-  "kontrol": 37,
-  "sinama": 2693,
-  "gecen": 34,
-  "bilinen": 1,
-  "sorun": 2,
-  "sure": 12.4,
-  "kosu": 1926
+  "kontrol": 118,
+  "sinama": 3304,
+  "gecen": 113,
+  "bilinen": 2,
+  "sorun": 3,
+  "sure": 138.5,
+  "kosu": 1927
  },
  "sorunlar": [
   {
@@ -26,25 +26,36 @@
    "oyku": "kod",
    "not": "1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']",
    "onarilabilir": false
+  },
+  {
+   "ad": "Akıl hocası dosyaları bayatlamamış",
+   "onem": "orta",
+   "oyku": "bekci",
+   "not": "1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-duruyor",
+   "onarilabilir": false
   }
  ],
  "bilinenler": [
   {
    "ad": "Math.min(...dizi) yığın taşması",
    "not": "app.js:764; app.js:5084; gerok.js:448; sihirbaz.js:454; sihirbaz.js:455; sihirbaz.js:456 · kabul edildi: Altı yerin hepsi küçük dizi (gün sayısı, durak sayısı, "
+  },
+  {
+   "ad": "Arşivde fotoğrafların aslı var",
+   "not": "(ayrıntı panoda)"
   }
  ],
  "onarilan": [],
  "gruplar": {
   "yayin": {
-   "gecen": 10,
-   "toplam": 10,
-   "sinama": 103
+   "gecen": 15,
+   "toplam": 15,
+   "sinama": 147
   },
   "bekci": {
-   "gecen": 4,
-   "toplam": 4,
-   "sinama": 16
+   "gecen": 8,
+   "toplam": 9,
+   "sinama": 83
   },
   "yedek": {
    "gecen": 0,
@@ -57,9 +68,9 @@
    "sinama": 24
   },
   "kod": {
-   "gecen": 8,
-   "toplam": 9,
-   "sinama": 1528
+   "gecen": 10,
+   "toplam": 11,
+   "sinama": 1545
   },
   "veri": {
    "gecen": 2,
@@ -67,22 +78,42 @@
    "sinama": 9
   },
   "gizlilik": {
-   "gecen": 5,
-   "toplam": 5,
-   "sinama": 128
+   "gecen": 7,
+   "toplam": 7,
+   "sinama": 130
   },
   "bilgi": {
    "gecen": 5,
    "toplam": 5,
    "sinama": 883
+  },
+  "sartname": {
+   "gecen": 1,
+   "toplam": 1,
+   "sinama": 409
+  },
+  "depolama": {
+   "gecen": 4,
+   "toplam": 4,
+   "sinama": 4
+  },
+  "kaynak": {
+   "gecen": 5,
+   "toplam": 5,
+   "sinama": 11
+  },
+  "davranis": {
+   "gecen": 57,
+   "toplam": 57,
+   "sinama": 57
   }
  },
  "derin": {
-  "kadans": "gunluk",
-  "zaman": "2026-12-11T04:37:11+03:00",
-  "kontrol": 110,
-  "sinama": 3290,
-  "gecen": 106,
+  "kadans": "haftalik",
+  "zaman": "2026-12-12T02:57:32+03:00",
+  "kontrol": 118,
+  "sinama": 3304,
+  "gecen": 113,
   "sorun": 3,
   "gruplar": {
    "yayin": {
@@ -131,9 +162,14 @@
     "sinama": 409
    },
    "depolama": {
-    "gecen": 1,
-    "toplam": 1,
-    "sinama": 1
+    "gecen": 4,
+    "toplam": 4,
+    "sinama": 4
+   },
+   "kaynak": {
+    "gecen": 5,
+    "toplam": 5,
+    "sinama": 11
    },
    "davranis": {
     "gecen": 57,
@@ -143,13 +179,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "ef7c858322f2",
-   "t": 1796802067882,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "Uygulamanızda iki önemli eksiklik tespit edildi. Telefonunuzdaki veri yedeğinin üzerinden 14 günden fazla zaman geçmiş ve Kurmancî dil seçeneğinde \"app.js\" dosyasında geçen bir cümlenin çevirisi eksik kalmış. Veri kaybını önlemek için yeni bir yedek almanız ve eksik metnin çevirisini tamamlamanız gerekiyor.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 102.9 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
   {
    "id": "8adbcc6b317b",
    "t": 1796804436891,
@@ -317,6 +346,13 @@
    "onem": "sorun",
    "baslik": "2 sorun buldum",
    "govde": "Uygulamanda çözülmesi gereken iki önemli konu var. İlk olarak, telefonundaki verilerin güvende kalması için uygulamanın en son 105.6 gün önce alınan yedek dosyasını tazeleyerek yeni bir yedek almalısın. İkinci olarak, Kurmancî dili sözlüğünde \"app.js\" dosyasındaki eksik olan 1 adet çeviriyi tamamlaman gerekiyor.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 105.6 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
+  },
+  {
+   "id": "9673ebd2b274",
+   "t": 1797033453548,
+   "onem": "sorun",
+   "baslik": "3 sorun buldum",
+   "govde": "Telefon yedeğiniz 105 günden uzun süredir güncellenmediği ve Kurmancî sözlüğünde bir çeviri eksik olduğu için sistem uyarısı aldınız. Ayrıca güncellenmesi gereken 1 adet rehber dosyası bekliyor. Uygulamanın sağlıklı çalışması için yeni bir yedek almalı, eksik çeviriyi tamamlamalı ve bekleyen dosyayı güncellemelisiniz.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 105.6 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Akıl hocası dosyaları bayatlamamış\n   1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefo"
   }
  ],
  "bekleyen": [
@@ -357,12 +393,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-10T13:22:47+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-10T14:27:53+03:00",
    "k": "saatlik",
@@ -596,6 +626,12 @@
    "k": "6saat",
    "g": 34,
    "n": 37
+  },
+  {
+   "t": "2026-12-12T02:57:32+03:00",
+   "k": "haftalik",
+   "g": 113,
+   "n": 118
   }
  ]
 }
