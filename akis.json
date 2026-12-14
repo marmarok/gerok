@@ -1,16 +1,16 @@
 {
  "bicim": 1,
- "zaman": "2026-12-15T02:20:19+03:00",
- "kadans": "gunluk",
+ "zaman": "2026-12-15T02:26:36+03:00",
+ "kadans": "6saat",
  "durum": "sorun",
  "sayilar": {
-  "kontrol": 110,
-  "sinama": 3290,
-  "gecen": 106,
+  "kontrol": 37,
+  "sinama": 2693,
+  "gecen": 34,
   "bilinen": 1,
-  "sorun": 3,
-  "sure": 123.5,
-  "kosu": 2003
+  "sorun": 2,
+  "sure": 10.9,
+  "kosu": 2004
  },
  "sorunlar": [
   {
@@ -26,13 +26,6 @@
    "oyku": "kod",
    "not": "1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']",
    "onarilabilir": false
-  },
-  {
-   "ad": "Akıl hocası dosyaları bayatlamamış",
-   "onem": "orta",
-   "oyku": "bekci",
-   "not": "1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-duruyor",
-   "onarilabilir": false
   }
  ],
  "bilinenler": [
@@ -44,14 +37,14 @@
  "onarilan": [],
  "gruplar": {
   "yayin": {
-   "gecen": 15,
-   "toplam": 15,
-   "sinama": 147
+   "gecen": 10,
+   "toplam": 10,
+   "sinama": 103
   },
   "bekci": {
-   "gecen": 8,
-   "toplam": 9,
-   "sinama": 83
+   "gecen": 4,
+   "toplam": 4,
+   "sinama": 16
   },
   "yedek": {
    "gecen": 0,
@@ -64,9 +57,9 @@
    "sinama": 24
   },
   "kod": {
-   "gecen": 10,
-   "toplam": 11,
-   "sinama": 1545
+   "gecen": 8,
+   "toplam": 9,
+   "sinama": 1528
   },
   "veri": {
    "gecen": 2,
@@ -74,29 +67,14 @@
    "sinama": 9
   },
   "gizlilik": {
-   "gecen": 7,
-   "toplam": 7,
-   "sinama": 130
+   "gecen": 5,
+   "toplam": 5,
+   "sinama": 128
   },
   "bilgi": {
    "gecen": 5,
    "toplam": 5,
    "sinama": 883
-  },
-  "sartname": {
-   "gecen": 1,
-   "toplam": 1,
-   "sinama": 409
-  },
-  "depolama": {
-   "gecen": 1,
-   "toplam": 1,
-   "sinama": 1
-  },
-  "davranis": {
-   "gecen": 57,
-   "toplam": 57,
-   "sinama": 57
   }
  },
  "derin": {
@@ -165,13 +143,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "e721d1c645ce",
-   "t": 1797050219002,
-   "onem": "sorun",
-   "baslik": "3 sorun buldum",
-   "govde": "Uygulamanda güncel olmayan telefon yedekleri, eksik bir Kurmancî çevirisi ve uzun süredir bekleyen bir akıl hocası dosyası tespit edildi. Telefon yedeklerini tazelemeli, `app.js` dosyasındaki eksik çeviriyi tamamlamalı ve bekleyen akıl hocası dosyasını güncellemelisin. Bu adımları tamamladığında uygulamanın bakımı sorunsuz bir şekilde yapılmış olacaktır.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 105.8 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Akıl hocası dosyaları bayatlamamış\n   1 dosya 3 günden uzun s"
-  },
   {
    "id": "789bd02da570",
    "t": 1797051559461,
@@ -339,6 +310,13 @@
    "onem": "sorun",
    "baslik": "3 sorun buldum",
    "govde": "Telefon yedeğiniz 108 gündür güncellenmediği için eski kalmış, Kurmancî sözlüğünde eksik bir kelime var ve sistemdeki bir çalışma dosyası 3 günden fazladır bekliyor. Uygulamanın verilerini korumak ve düzgün çalışmasını sağlamak için yeni bir telefon yedeği almanız, sözlüğe eksik çeviriyi eklemeniz ve bekleyen dosyayı temizlemeniz gerekiyor. Bu adımları sırayla tamamlayarak uygulamanızın bakımını kolayca yapabilirsiniz.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 108.5 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [o"
+  },
+  {
+   "id": "8a39d532c96f",
+   "t": 1797290798059,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "Uygulamanda çözülmesi gereken iki önemli konu var. İlk olarak, telefonundaki gezi yedeğin 108.5 gündür güncellenmemiş; uygulamanın ayarlarından yeni bir yedek alarak verilerini güvenceye almalısın. İkinci olarak, Kurmancî dil seçeneğinde \"app.js\" dosyasındaki eksik olan 1 adet çeviriyi tamamlaman gerekiyor.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 108.5 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
   }
  ],
  "bekleyen": [
@@ -379,12 +357,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-13T11:21:57+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-13T12:28:39+03:00",
    "k": "saatlik",
@@ -618,6 +590,12 @@
    "k": "gunluk",
    "g": 106,
    "n": 110
+  },
+  {
+   "t": "2026-12-15T02:26:36+03:00",
+   "k": "6saat",
+   "g": 34,
+   "n": 37
   }
  ]
 }
