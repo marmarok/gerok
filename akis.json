@@ -1,102 +1,35 @@
 {
  "bicim": 1,
- "zaman": "2026-12-19T09:55:44+03:00",
- "kadans": "gunluk",
- "durum": "sorun",
+ "zaman": "2026-12-19T10:29:46+03:00",
+ "kadans": "saatlik",
+ "durum": "iyi",
  "sayilar": {
-  "kontrol": 110,
-  "sinama": 3290,
-  "gecen": 106,
-  "bilinen": 1,
-  "sorun": 3,
-  "sure": 119.1,
-  "kosu": 2114
+  "kontrol": 5,
+  "sinama": 38,
+  "gecen": 5,
+  "bilinen": 0,
+  "sorun": 0,
+  "sure": 0.5,
+  "kosu": 2116
  },
- "sorunlar": [
-  {
-   "ad": "Telefon yedeği duruyor",
-   "onem": "yuksek",
-   "oyku": "yedek",
-   "not": "2 yedek · en yenisi 112.9 gün önce, 378 MB — 14 günden eski",
-   "onarilabilir": false
-  },
-  {
-   "ad": "Kurmancî sözlüğü tam",
-   "onem": "yuksek",
-   "oyku": "kod",
-   "not": "1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']",
-   "onarilabilir": false
-  },
-  {
-   "ad": "Akıl hocası dosyaları bayatlamamış",
-   "onem": "orta",
-   "oyku": "bekci",
-   "not": "1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-duruyor",
-   "onarilabilir": false
-  }
- ],
- "bilinenler": [
-  {
-   "ad": "Math.min(...dizi) yığın taşması",
-   "not": "app.js:764; app.js:5084; gerok.js:448; sihirbaz.js:454; sihirbaz.js:455; sihirbaz.js:456 · kabul edildi: Altı yerin hepsi küçük dizi (gün sayısı, durak sayısı, "
-  }
- ],
+ "sorunlar": [],
+ "bilinenler": [],
  "onarilan": [],
  "gruplar": {
   "yayin": {
-   "gecen": 15,
-   "toplam": 15,
-   "sinama": 147
+   "gecen": 3,
+   "toplam": 3,
+   "sinama": 6
   },
   "bekci": {
-   "gecen": 8,
-   "toplam": 9,
-   "sinama": 83
-  },
-  "yedek": {
-   "gecen": 0,
+   "gecen": 1,
    "toplam": 1,
-   "sinama": 2
+   "sinama": 8
   },
   "koprü": {
    "gecen": 1,
    "toplam": 1,
    "sinama": 24
-  },
-  "kod": {
-   "gecen": 10,
-   "toplam": 11,
-   "sinama": 1545
-  },
-  "veri": {
-   "gecen": 2,
-   "toplam": 2,
-   "sinama": 9
-  },
-  "gizlilik": {
-   "gecen": 7,
-   "toplam": 7,
-   "sinama": 130
-  },
-  "bilgi": {
-   "gecen": 5,
-   "toplam": 5,
-   "sinama": 883
-  },
-  "sartname": {
-   "gecen": 1,
-   "toplam": 1,
-   "sinama": 409
-  },
-  "depolama": {
-   "gecen": 1,
-   "toplam": 1,
-   "sinama": 1
-  },
-  "davranis": {
-   "gecen": 57,
-   "toplam": 57,
-   "sinama": 57
   }
  },
  "derin": {
@@ -165,13 +98,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "e8f6f105d904",
-   "t": 1797427160899,
-   "onem": "sorun",
-   "baslik": "6 sorun buldum",
-   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Canlı sürüm yereldekiyle aynı\n   okunamadı: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 110.1 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Bilgi paketi yayında\n   canlı pakete ulaşılamadı"
-  },
   {
    "id": "19d665c69edd",
    "t": 1797427288424,
@@ -339,6 +265,13 @@
    "onem": "sorun",
    "baslik": "3 sorun buldum",
    "govde": "Telefonunuzdaki uygulama yedeğiniz 14 günden daha eski olduğu için güncelliğini kaybetmiş ve Kürtçe (Kurmancî) sözlükte \"app.js\" dosyasında bir ifadenin çevirisi eksik kalmış. Ayrıca sistemdeki rehber dosyalarından biri 3 günden uzun süredir güncellenmeyi bekliyor. Uygulamanızın sorunsuz çalışması için yeni bir yedek almalı, eksik çeviriyi tamamlamalı ve bekleyen rehber dosyasını güncellemelisiniz.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 112.9 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Akıl hocası dosy"
+  },
+  {
+   "id": "85a61e18a7e9",
+   "t": 1797665386416,
+   "onem": "iyi",
+   "baslik": "Söylediğim sorunlar kapandı",
+   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
   }
  ],
  "bekleyen": [
@@ -379,18 +312,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-17T18:24:01+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-17T22:56:33+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-18T00:01:40+03:00",
    "k": "saatlik",
@@ -618,6 +539,18 @@
    "k": "gunluk",
    "g": 106,
    "n": 110
+  },
+  {
+   "t": "2026-12-19T10:29:36+03:00",
+   "k": "6saat",
+   "g": 34,
+   "n": 37
+  },
+  {
+   "t": "2026-12-19T10:29:46+03:00",
+   "k": "saatlik",
+   "g": 5,
+   "n": 5
   }
  ]
 }
