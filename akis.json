@@ -1,23 +1,23 @@
 {
  "bicim": 1,
- "zaman": "2026-12-21T04:35:10+03:00",
- "kadans": "gunluk",
+ "zaman": "2026-12-21T05:16:07+03:00",
+ "kadans": "6saat",
  "durum": "sorun",
  "sayilar": {
-  "kontrol": 110,
-  "sinama": 3290,
-  "gecen": 106,
+  "kontrol": 37,
+  "sinama": 2693,
+  "gecen": 34,
   "bilinen": 1,
-  "sorun": 3,
-  "sure": 128.7,
-  "kosu": 2142
+  "sorun": 2,
+  "sure": 13.2,
+  "kosu": 2143
  },
  "sorunlar": [
   {
    "ad": "Telefon yedeği duruyor",
    "onem": "yuksek",
    "oyku": "yedek",
-   "not": "2 yedek · en yenisi 114.6 gün önce, 378 MB — 14 günden eski",
+   "not": "2 yedek · en yenisi 114.7 gün önce, 378 MB — 14 günden eski",
    "onarilabilir": false
   },
   {
@@ -25,13 +25,6 @@
    "onem": "yuksek",
    "oyku": "kod",
    "not": "1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']",
-   "onarilabilir": false
-  },
-  {
-   "ad": "Akıl hocası dosyaları bayatlamamış",
-   "onem": "orta",
-   "oyku": "bekci",
-   "not": "1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-duruyor",
    "onarilabilir": false
   }
  ],
@@ -44,14 +37,14 @@
  "onarilan": [],
  "gruplar": {
   "yayin": {
-   "gecen": 15,
-   "toplam": 15,
-   "sinama": 147
+   "gecen": 10,
+   "toplam": 10,
+   "sinama": 103
   },
   "bekci": {
-   "gecen": 8,
-   "toplam": 9,
-   "sinama": 83
+   "gecen": 4,
+   "toplam": 4,
+   "sinama": 16
   },
   "yedek": {
    "gecen": 0,
@@ -64,9 +57,9 @@
    "sinama": 24
   },
   "kod": {
-   "gecen": 10,
-   "toplam": 11,
-   "sinama": 1545
+   "gecen": 8,
+   "toplam": 9,
+   "sinama": 1528
   },
   "veri": {
    "gecen": 2,
@@ -74,29 +67,14 @@
    "sinama": 9
   },
   "gizlilik": {
-   "gecen": 7,
-   "toplam": 7,
-   "sinama": 130
+   "gecen": 5,
+   "toplam": 5,
+   "sinama": 128
   },
   "bilgi": {
    "gecen": 5,
    "toplam": 5,
    "sinama": 883
-  },
-  "sartname": {
-   "gecen": 1,
-   "toplam": 1,
-   "sinama": 409
-  },
-  "depolama": {
-   "gecen": 1,
-   "toplam": 1,
-   "sinama": 1
-  },
-  "davranis": {
-   "gecen": 57,
-   "toplam": 57,
-   "sinama": 57
   }
  },
  "derin": {
@@ -165,13 +143,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "eac4bf566b3d",
-   "t": 1797516240240,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 111.2 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
   {
    "id": "d6afe31561ac",
    "t": 1797517136473,
@@ -339,6 +310,13 @@
    "onem": "sorun",
    "baslik": "3 sorun buldum",
    "govde": "Uygulamanızda telefon yedeğinin çok eskimesi, Kurmancî sözlüğünde eksik bir metin bulunması ve bir akıl hocası dosyasının güncelliğini yitirmesi nedeniyle üç kontrol başarısız oldu. \n\nLütfen en son yedekten bu yana 14 günden fazla zaman geçtiği için yeni bir yedek alın ve \"app.js\" dosyasındaki eksik Kurmancî çevirisini tamamlayın. Ayrıca 3 günden uzun süredir bekleyen ilgili kontrol dosyasını güncelleyerek sistemi tazeleyin.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 114.6 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö'"
+  },
+  {
+   "id": "d8ab22cc2b37",
+   "t": 1797819410298,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "Telefon yedeğiniz çok eskidiği için verileriniz riske girebilir ve Kurmancî sözlüğünüzde bir cümlelik çeviri eksiği bulunuyor. En son gezi verilerinizi korumak adına hemen yeni bir telefon yedeği almanız gerekiyor. Ardından `app.js` dosyasındaki eksik olan Kurmancî çeviriyi tamamlamalısınız.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 114.7 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
   }
  ],
  "bekleyen": [
@@ -379,12 +357,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-18T23:38:50+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-19T00:43:56+03:00",
    "k": "saatlik",
@@ -618,6 +590,12 @@
    "k": "gunluk",
    "g": 106,
    "n": 110
+  },
+  {
+   "t": "2026-12-21T05:16:07+03:00",
+   "k": "6saat",
+   "g": 34,
+   "n": 37
   }
  ]
 }
