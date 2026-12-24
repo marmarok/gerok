@@ -1,44 +1,111 @@
 {
  "bicim": 1,
- "zaman": "2026-12-24T19:08:35+03:00",
- "kadans": "saatlik",
- "durum": "iyi",
+ "zaman": "2026-12-24T19:52:19+03:00",
+ "kadans": "gunluk",
+ "durum": "sorun",
  "sayilar": {
-  "kontrol": 5,
-  "sinama": 38,
-  "gecen": 5,
-  "bilinen": 0,
-  "sorun": 0,
-  "sure": 0.8,
-  "kosu": 2232
+  "kontrol": 110,
+  "sinama": 3290,
+  "gecen": 106,
+  "bilinen": 1,
+  "sorun": 3,
+  "sure": 134.6,
+  "kosu": 2233
  },
- "sorunlar": [],
- "bilinenler": [],
+ "sorunlar": [
+  {
+   "ad": "Telefon yedeği duruyor",
+   "onem": "yuksek",
+   "oyku": "yedek",
+   "not": "2 yedek · en yenisi 118.3 gün önce, 378 MB — 14 günden eski",
+   "onarilabilir": false
+  },
+  {
+   "ad": "Kurmancî sözlüğü tam",
+   "onem": "yuksek",
+   "oyku": "kod",
+   "not": "1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']",
+   "onarilabilir": false
+  },
+  {
+   "ad": "Akıl hocası dosyaları bayatlamamış",
+   "onem": "orta",
+   "oyku": "bekci",
+   "not": "1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-duruyor",
+   "onarilabilir": false
+  }
+ ],
+ "bilinenler": [
+  {
+   "ad": "Math.min(...dizi) yığın taşması",
+   "not": "app.js:764; app.js:5084; gerok.js:448; sihirbaz.js:454; sihirbaz.js:455; sihirbaz.js:456 · kabul edildi: Altı yerin hepsi küçük dizi (gün sayısı, durak sayısı, "
+  }
+ ],
  "onarilan": [],
  "gruplar": {
   "yayin": {
-   "gecen": 3,
-   "toplam": 3,
-   "sinama": 6
+   "gecen": 15,
+   "toplam": 15,
+   "sinama": 147
   },
   "bekci": {
-   "gecen": 1,
+   "gecen": 8,
+   "toplam": 9,
+   "sinama": 83
+  },
+  "yedek": {
+   "gecen": 0,
    "toplam": 1,
-   "sinama": 8
+   "sinama": 2
   },
   "koprü": {
    "gecen": 1,
    "toplam": 1,
    "sinama": 24
+  },
+  "kod": {
+   "gecen": 10,
+   "toplam": 11,
+   "sinama": 1545
+  },
+  "veri": {
+   "gecen": 2,
+   "toplam": 2,
+   "sinama": 9
+  },
+  "gizlilik": {
+   "gecen": 7,
+   "toplam": 7,
+   "sinama": 130
+  },
+  "bilgi": {
+   "gecen": 5,
+   "toplam": 5,
+   "sinama": 883
+  },
+  "sartname": {
+   "gecen": 1,
+   "toplam": 1,
+   "sinama": 409
+  },
+  "depolama": {
+   "gecen": 1,
+   "toplam": 1,
+   "sinama": 1
+  },
+  "davranis": {
+   "gecen": 57,
+   "toplam": 57,
+   "sinama": 57
   }
  },
  "derin": {
   "kadans": "gunluk",
-  "zaman": "2026-12-23T11:12:00+03:00",
-  "kontrol": 54,
-  "sinama": 3234,
-  "gecen": 48,
-  "sorun": 5,
+  "zaman": "2026-12-24T19:52:19+03:00",
+  "kontrol": 110,
+  "sinama": 3290,
+  "gecen": 106,
+  "sorun": 3,
   "gruplar": {
    "yayin": {
     "gecen": 15,
@@ -71,7 +138,7 @@
     "sinama": 9
    },
    "gizlilik": {
-    "gecen": 6,
+    "gecen": 7,
     "toplam": 7,
     "sinama": 130
    },
@@ -91,20 +158,13 @@
     "sinama": 1
    },
    "davranis": {
-    "gecen": 0,
-    "toplam": 1,
-    "sinama": 1
+    "gecen": 57,
+    "toplam": 57,
+    "sinama": 57
    }
   }
  },
  "mesajlar": [
-  {
-   "id": "7962b28f04fd",
-   "t": 1797898166922,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
   {
    "id": "e60502d42bb9",
    "t": 1797905613163,
@@ -272,6 +332,13 @@
    "onem": "iyi",
    "baslik": "Söylediğim sorunlar kapandı",
    "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
+  },
+  {
+   "id": "3d7dd971eada",
+   "t": 1798131150794,
+   "onem": "sorun",
+   "baslik": "3 sorun buldum",
+   "govde": "Uygulamanızda telefon yedeğinin çok eski olması, Kurmancî dil seçeneğinde eksik bir çeviri metni bulunması ve bekleyen bir akıl hocası dosyası nedeniyle kontroller başarısız oldu. Bu sorunları çözmek için yeni bir telefon yedeği almalı ve \"app.js\" dosyasındaki eksik Kurmancî çeviriyi tamamlamalısınız. Ayrıca 3 günden fazla süredir bekleyen güncellemeyi onaylayıp sisteme göndermeniz gerekiyor.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 118.3 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Akıl hocası dosyaları "
   }
  ],
  "bekleyen": [
@@ -301,15 +368,6 @@
     "Gerçekten bozuk, bak",
     "Yanlış alarm"
    ]
-  },
-  {
-   "id": "7048e2eebfbe",
-   "soru": "“Canlı sürüm yereldekiyle aynı” kontrolü takılıyor ve kendim onaramadım. Bu senin bildiğin ve kabul ettiğin bir durum mu, yoksa gerçekten bozuk mu? (Ayrıntısı panoda duruyor.)",
-   "secenekler": [
-    "Bu bilinen bir durum",
-    "Gerçekten bozuk, bak",
-    "Yanlış alarm"
-   ]
   }
  ],
  "telefonSinamasi": [
@@ -321,12 +379,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-23T04:09:31+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-23T04:25:01+03:00",
    "k": "6saat",
@@ -560,6 +612,12 @@
    "k": "saatlik",
    "g": 5,
    "n": 5
+  },
+  {
+   "t": "2026-12-24T19:52:19+03:00",
+   "k": "gunluk",
+   "g": 106,
+   "n": 110
   }
  ]
 }
