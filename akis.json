@@ -1,16 +1,16 @@
 {
  "bicim": 1,
- "zaman": "2026-12-24T19:52:19+03:00",
- "kadans": "gunluk",
+ "zaman": "2026-12-24T19:56:44+03:00",
+ "kadans": "6saat",
  "durum": "sorun",
  "sayilar": {
-  "kontrol": 110,
-  "sinama": 3290,
-  "gecen": 106,
+  "kontrol": 37,
+  "sinama": 2693,
+  "gecen": 34,
   "bilinen": 1,
-  "sorun": 3,
-  "sure": 134.6,
-  "kosu": 2233
+  "sorun": 2,
+  "sure": 12.1,
+  "kosu": 2234
  },
  "sorunlar": [
   {
@@ -26,13 +26,6 @@
    "oyku": "kod",
    "not": "1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']",
    "onarilabilir": false
-  },
-  {
-   "ad": "Akıl hocası dosyaları bayatlamamış",
-   "onem": "orta",
-   "oyku": "bekci",
-   "not": "1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-duruyor",
-   "onarilabilir": false
   }
  ],
  "bilinenler": [
@@ -44,14 +37,14 @@
  "onarilan": [],
  "gruplar": {
   "yayin": {
-   "gecen": 15,
-   "toplam": 15,
-   "sinama": 147
+   "gecen": 10,
+   "toplam": 10,
+   "sinama": 103
   },
   "bekci": {
-   "gecen": 8,
-   "toplam": 9,
-   "sinama": 83
+   "gecen": 4,
+   "toplam": 4,
+   "sinama": 16
   },
   "yedek": {
    "gecen": 0,
@@ -64,9 +57,9 @@
    "sinama": 24
   },
   "kod": {
-   "gecen": 10,
-   "toplam": 11,
-   "sinama": 1545
+   "gecen": 8,
+   "toplam": 9,
+   "sinama": 1528
   },
   "veri": {
    "gecen": 2,
@@ -74,29 +67,14 @@
    "sinama": 9
   },
   "gizlilik": {
-   "gecen": 7,
-   "toplam": 7,
-   "sinama": 130
+   "gecen": 5,
+   "toplam": 5,
+   "sinama": 128
   },
   "bilgi": {
    "gecen": 5,
    "toplam": 5,
    "sinama": 883
-  },
-  "sartname": {
-   "gecen": 1,
-   "toplam": 1,
-   "sinama": 409
-  },
-  "depolama": {
-   "gecen": 1,
-   "toplam": 1,
-   "sinama": 1
-  },
-  "davranis": {
-   "gecen": 57,
-   "toplam": 57,
-   "sinama": 57
   }
  },
  "derin": {
@@ -165,13 +143,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "e60502d42bb9",
-   "t": 1797905613163,
-   "onem": "sorun",
-   "baslik": "4 sorun buldum",
-   "govde": "• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 115.7 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Akıl hocası dosyaları bayatlamamış\n   1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-duruyor\n• [kritik] Tarayıcı sınamaları\n   file://~/gerok/bekci/tarayici.mjs:66\n  throw new Error('Chrome açılmadı');\n        ^\n\nError: Chrome açılmadı\n    at chromeBaslat (file://~/gerok/bekci/tarayici.mjs:66"
-  },
   {
    "id": "b158f286aa1e",
    "t": 1797905998892,
@@ -339,6 +310,13 @@
    "onem": "sorun",
    "baslik": "3 sorun buldum",
    "govde": "Uygulamanızda telefon yedeğinin çok eski olması, Kurmancî dil seçeneğinde eksik bir çeviri metni bulunması ve bekleyen bir akıl hocası dosyası nedeniyle kontroller başarısız oldu. Bu sorunları çözmek için yeni bir telefon yedeği almalı ve \"app.js\" dosyasındaki eksik Kurmancî çeviriyi tamamlamalısınız. Ayrıca 3 günden fazla süredir bekleyen güncellemeyi onaylayıp sisteme göndermeniz gerekiyor.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 118.3 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Akıl hocası dosyaları "
+  },
+  {
+   "id": "6453d393b9ff",
+   "t": 1798131486949,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "Uygulamanın telefon yedeği çok eski kaldığı için veri kaybı riski var ve Kurmancî dil sözlüğünde bir cümlenin çevirisi eksik görünüyor. \n\nYedekleme sistemini çalıştırarak güncel bir yedek almalı ve `app.js` dosyasında yarım kalan Kurmancî çevirisini tamamlamalısın. Böylece hem verilerin güvende olur hem de uygulamanın eksik dili tamamlanır.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 118.3 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
   }
  ],
  "bekleyen": [
@@ -379,12 +357,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-23T04:25:01+03:00",
-   "k": "6saat",
-   "g": 34,
-   "n": 37
-  },
   {
    "t": "2026-12-23T05:16:23+03:00",
    "k": "saatlik",
@@ -618,6 +590,12 @@
    "k": "gunluk",
    "g": 106,
    "n": 110
+  },
+  {
+   "t": "2026-12-24T19:56:44+03:00",
+   "k": "6saat",
+   "g": 34,
+   "n": 37
   }
  ]
 }
