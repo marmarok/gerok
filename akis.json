@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "zaman": "2026-12-24T14:47:36+03:00",
+ "zaman": "2026-12-24T19:08:35+03:00",
  "kadans": "saatlik",
  "durum": "iyi",
  "sayilar": {
@@ -9,8 +9,8 @@
   "gecen": 5,
   "bilinen": 0,
   "sorun": 0,
-  "sure": 4.1,
-  "kosu": 2228
+  "sure": 0.8,
+  "kosu": 2232
  },
  "sorunlar": [],
  "bilinenler": [],
@@ -98,27 +98,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "b5b90a2c9541",
-   "t": 1797886144165,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 115.4 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']"
-  },
-  {
-   "id": "072e337ce5ae",
-   "t": 1797886451120,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
-  {
-   "id": "c924db05c93c",
-   "t": 1797897027886,
-   "onem": "sorun",
-   "baslik": "4 sorun buldum",
-   "govde": "• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 115.6 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir bö']\n• [orta] Akıl hocası dosyaları bayatlamamış\n   1 dosya 3 günden uzun süredir bekliyor: 20260911-1908-telefon-yede-i-duruyor\n• [kritik] Tarayıcı sınamaları\n   file://~/gerok/bekci/tarayici.mjs:66\n  throw new Error('Chrome açılmadı');\n        ^\n\nError: Chrome açılmadı\n    at chromeBaslat (file://~/gerok/bekci/tarayici.mjs:66"
-  },
   {
    "id": "7962b28f04fd",
    "t": 1797898166922,
@@ -272,6 +251,27 @@
    "onem": "iyi",
    "baslik": "Söylediğim sorunlar kapandı",
    "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
+  },
+  {
+   "id": "fb9896f728d2",
+   "t": 1798116790494,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 51] Network is unreachable>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 51] Network is unreachable>"
+  },
+  {
+   "id": "9b4503699fde",
+   "t": 1798120704237,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "id": "9f8b157ec85b",
+   "t": 1798128515233,
+   "onem": "iyi",
+   "baslik": "Söylediğim sorunlar kapandı",
+   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
   }
  ],
  "bekleyen": [
@@ -321,30 +321,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-22T22:35:10+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-23T00:47:14+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-23T01:53:28+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-23T02:59:23+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-23T04:09:31+03:00",
    "k": "saatlik",
@@ -557,6 +533,30 @@
   },
   {
    "t": "2026-12-24T14:47:36+03:00",
+   "k": "saatlik",
+   "g": 5,
+   "n": 5
+  },
+  {
+   "t": "2026-12-24T15:53:10+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-24T16:58:24+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-24T18:03:37+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-24T19:08:35+03:00",
    "k": "saatlik",
    "g": 5,
    "n": 5
