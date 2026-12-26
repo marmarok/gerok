@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "zaman": "2026-12-26T09:07:42+03:00",
+ "zaman": "2026-12-26T16:49:53+03:00",
  "kadans": "saatlik",
  "durum": "iyi",
  "sayilar": {
@@ -9,8 +9,8 @@
   "gecen": 5,
   "bilinen": 0,
   "sorun": 0,
-  "sure": 0.5,
-  "kosu": 2276
+  "sure": 6.0,
+  "kosu": 2279
  },
  "sorunlar": [],
  "bilinenler": [],
@@ -98,27 +98,6 @@
   }
  },
  "mesajlar": [
-  {
-   "id": "c2d8a29f22e9",
-   "t": 1798086961452,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "Sisteminizde düzeltilmesi gereken iki önemli durum var: Telefon yedeğiniz 117.8 gündür alınmamış ve Kurmancî dil seçeneğinde eksik bir çeviri metni bulunuyor. Yedeklerinizi güncel tutmak için yeni bir yedekleme başlatmalı ve app.js dosyasında yarım kalan \"Bu duraklar internetsiz haritada yok. Bir bö\" ifadesini tam çevirisiyle güncellemelisiniz. Bu işlemleri yaptıktan sonra uygulamanız sorunsuz şekilde çalışmaya devam edecektir.\n\n— bunu yazan yapay zekâ (google); aşağısı bekçinin kendi ölçümü —\n\n• [yuksek] Telefon yedeği duruyor\n   2 yedek · en yenisi 117.8 gün önce, 378 MB — 14 günden eski\n• [yuksek] Kurmancî sözlüğü tam\n   1 çeviri eksik: ['app.js: Bu duraklar internetsiz haritada yok. Bir "
-  },
-  {
-   "id": "a15c7f964b9b",
-   "t": 1798089388551,
-   "onem": "iyi",
-   "baslik": "Söylediğim sorunlar kapandı",
-   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
-  },
-  {
-   "id": "fa88bcebeb7a",
-   "t": 1798097210453,
-   "onem": "sorun",
-   "baslik": "2 sorun buldum",
-   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 51] Network is unreachable>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 51] Network is unreachable>"
-  },
   {
    "id": "a3d883d1663b",
    "t": 1798101124198,
@@ -272,6 +251,27 @@
    "onem": "iyi",
    "baslik": "Söylediğim sorunlar kapandı",
    "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
+  },
+  {
+   "id": "69bb5ea693e5",
+   "t": 1798269179313,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 51] Network is unreachable>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 51] Network is unreachable>"
+  },
+  {
+   "id": "474f98576465",
+   "t": 1798273093426,
+   "onem": "sorun",
+   "baslik": "2 sorun buldum",
+   "govde": "• [kritik] Canlı site ayakta\n   URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>\n• [kritik] Canlı index.html açılıyor\n   <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+   "id": "53f5216c92bf",
+   "t": 1798292994127,
+   "onem": "iyi",
+   "baslik": "Söylediğim sorunlar kapandı",
+   "govde": "Hepsi geçti. 5/5 kontrol · 38 ayrı sınama."
   }
  ],
  "bekleyen": [
@@ -321,24 +321,6 @@
   "Bir sesin altındaki 'Yazıyı düzelt' — açılıyor, kaydediyor mu?"
  ],
  "gecmis": [
-  {
-   "t": "2026-12-24T22:23:55+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-24T23:29:00+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
-  {
-   "t": "2026-12-25T00:34:07+03:00",
-   "k": "saatlik",
-   "g": 5,
-   "n": 5
-  },
   {
    "t": "2026-12-25T01:39:13+03:00",
    "k": "saatlik",
@@ -557,6 +539,24 @@
   },
   {
    "t": "2026-12-26T09:07:42+03:00",
+   "k": "saatlik",
+   "g": 5,
+   "n": 5
+  },
+  {
+   "t": "2026-12-26T10:12:59+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-26T11:18:13+03:00",
+   "k": "saatlik",
+   "g": 3,
+   "n": 5
+  },
+  {
+   "t": "2026-12-26T16:49:53+03:00",
    "k": "saatlik",
    "g": 5,
    "n": 5
